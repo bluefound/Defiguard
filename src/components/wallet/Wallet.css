@@ -1,0 +1,104 @@
+.wallet-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.wallet-container h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.connect-btn, .send-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin: 1rem 0;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.connect-btn:hover, .send-btn:hover {
+  background-color: #0056b3;
+}
+
+.wallet-info {
+  margin: 1.5rem 0;
+}
+
+.wallet-address, .wallet-balance {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background-color: white;
+  border-radius: 4px;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.send-form {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.send-form h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.status {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  text-align: center;
+  color: #495057;
+}
+
+.receive-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.receive-address {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  font-family: monospace;
+  word-break: break-all;
+  text-align: center;
+}
+
+.receive-address code {
+  background-color: #f1f1f1;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-size: 0.9em;
+}

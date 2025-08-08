@@ -1,0 +1,18 @@
+/* Wallet Section */
+.wallet-section {
+  padding: 3rem 0;
+  background-color: #f8f9fa;
+}
+
+.wallet-section .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .wallet-section {
+    padding: 2rem 0;
+  }
+}

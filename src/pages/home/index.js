@@ -11,6 +11,7 @@ import TeamSection from "../../components/team";
 import ContactSection from "../../components/contact";
 import ClientSection from "../../components/client";
 import Footer from "../../components/footer";
+import Wallet from "../../components/wallet/Wallet";
 
 function Home() {
 	return (
@@ -18,6 +19,11 @@ function Home() {
 			<div className="header_section">
 				<Header />
 				<Banner />
+			</div>
+			<div className="wallet-section">
+				<div className="container">
+					<Wallet />
+				</div>
 			</div>
 			<ServicesSection />
 			<BlogSection />
